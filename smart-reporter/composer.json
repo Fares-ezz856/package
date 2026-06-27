@@ -1,0 +1,21 @@
+{
+    "name": "fares-ezz856/smart-reporter",
+    "description": "Smart Arabic PDF Reporter",
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0|^11.0",
+        "mpdf/mpdf": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fares\\SmartReporter\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Fares\\SmartReporter\\SmartReporterServiceProvider"
+            ]
+        }
+    }
+}
